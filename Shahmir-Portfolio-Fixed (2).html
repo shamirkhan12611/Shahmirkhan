@@ -2,16 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>Shahmir Khan — Entry-Level AI Engineer</title>
 <meta name="description" content="Portfolio of Shahmir Khan, an entry-level AI engineer in Karachi working on agentic AI, AI automation and prompt engineering.">
 <meta name="theme-color" content="#0A0A0B">
-<!-- TODO: after deploying, replace YOUR-USERNAME with your GitHub username (canonical + og:url) -->
-<link rel="canonical" href="https://YOUR-USERNAME.github.io/">
+<link rel="canonical" href="https://shamirkhan12611.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shahmir Khan — Entry-Level AI Engineer">
 <meta property="og:description" content="Agentic AI, AI automation and prompt engineering. Based in Karachi, Pakistan.">
-<meta property="og:url" content="https://YOUR-USERNAME.github.io/">
+<meta property="og:url" content="https://shamirkhan12611.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Shahmir Khan — Entry-Level AI Engineer">
 <meta name="twitter:description" content="Agentic AI, AI automation and prompt engineering. Based in Karachi, Pakistan.">
@@ -20,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Shahmir Khan","jobTitle":"AI Engineer","email":"mailto:shamirkhan12611@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressRegion":"Sindh","addressCountry":"PK"},"sameAs":["https://github.com/shamirkhan12611","https://www.linkedin.com/in/shahmir-khan-239163387"],"knowsAbout":["Agentic AI","AI Automation","Prompt Engineering","Model Context Protocol","Large Language Models"]}
+{"@context":"https://schema.org","@type":"Person","name":"Shahmir Khan","jobTitle":"AI Engineer","email":"shamirkhan12611@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressRegion":"Sindh","addressCountry":"PK"},"sameAs":["https://github.com/shamirkhan12611","https://www.linkedin.com/in/shahmir-khan-239163387"],"knowsAbout":["Agentic AI","AI Automation","Prompt Engineering","Model Context Protocol","Large Language Models"]}
 </script>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <style>
@@ -77,8 +76,8 @@ p{color:var(--muted)}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;min-height:100svh;padding-top:120px}
 
 .hero-visual{display:flex;flex-direction:column;align-items:center;gap:28px;min-width:0}
-.hero-portrait{width:clamp(190px,22vw,280px);aspect-ratio:1;border-radius:0;overflow:visible;border:0;padding:0;background:transparent;box-shadow:none}
-.hero-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;border-radius:0}
+.hero-portrait{width:clamp(190px,22vw,280px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:0;padding:0;background:transparent;box-shadow:none}
+.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:50%;transform:scale(1.04)}
 .hero-visual .term{width:100%}
 @media(max-width:860px){.hero-visual{gap:24px}.hero-portrait{width:clamp(170px,50vw,230px)}}
 
@@ -99,6 +98,7 @@ p{color:var(--muted)}
 .tbar span{margin-left:auto;font:400 .78rem 'JetBrains Mono',monospace;color:var(--muted)}
 .tb{padding:22px 20px;min-height:190px;font:400 .9rem/1.9 'JetBrains Mono',monospace;color:var(--text)}
 .tb b{color:var(--a2);font-weight:500}
+@media(max-width:560px){.tb{font-size:.8rem;min-height:250px}}
 
 /* Marquee */
 .marq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
@@ -132,7 +132,9 @@ p{color:var(--muted)}
 
 /* Projects */
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
-.ph{height:150px;border-radius:12px;margin-bottom:18px;border:1px dashed var(--line2);background:repeating-linear-gradient(45deg,transparent 0 10px,var(--soft) 10px 20px)}
+.ph{position:relative;height:150px;border-radius:12px;margin-bottom:18px;border:1px solid var(--line);background:linear-gradient(135deg,var(--soft),transparent),radial-gradient(circle at 80% 20%,rgba(79,140,255,.25),transparent 60%);display:grid;place-items:center;overflow:hidden}
+.ph .ico{font-size:1.5rem;font-weight:600;letter-spacing:-.02em;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ph .st{position:absolute;top:10px;left:10px;padding:3px 10px;border-radius:999px;border:1px solid var(--line2);background:var(--bg);font-size:.75rem;color:var(--muted)}
 
 /* Contact */
 .cta{text-align:center;padding:60px 28px;background:radial-gradient(ellipse at 50% 0,rgba(99,102,241,.18),transparent 60%),var(--card)}
@@ -242,7 +244,7 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
     <!-- NOTE: this terminal is a simulated demo for decoration. It does not run any real command. -->
     <div class="term rv" style="--d:.2s">
       <div class="tbar"><i></i><i></i><i></i><span>agent.sh (demo)</span></div>
-      <div class="tb" id="term" aria-label="Simulated terminal session"></div>
+      <div class="tb" id="term" role="img" aria-label="Simulated terminal session"></div>
     </div>
   </div>
 </section>
@@ -323,10 +325,24 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
 <section id="projects">
   <h2 class="rv">Projects</h2>
   <div class="pgrid">
-    <!-- TODO: replace each card with a real project: image, title, short description, tech chips, and a Code link to your GitHub repo. -->
-    <article class="card rv"><div class="ph"></div><h3>Coming soon</h3><p>My first projects will be published on GitHub.</p></article>
-    <article class="card rv" style="--d:.08s"><div class="ph"></div><h3>Coming soon</h3><p>Agentic AI and automation experiments.</p></article>
-    <article class="card rv" style="--d:.16s"><div class="ph"></div><h3>Coming soon</h3><p>Built with Python and AI tools.</p></article>
+    <article class="card rv">
+      <div class="ph"><span class="st">In development</span><span class="ico">WazAI</span></div>
+      <h3>WazAI: AI WhatsApp Agent</h3>
+      <p>A SaaS platform where small businesses run custom AI agents on the official WhatsApp Business API. Plans include a monthly message quota, answers from uploaded documents (RAG) and human handover. Built step by step with a coding agent and tested at each milestone.</p>
+      <div class="chips"><span>FastAPI</span><span>Next.js</span><span>PostgreSQL</span><span>pgvector</span><span>RAG</span></div>
+    </article>
+    <article class="card rv" style="--d:.08s">
+      <div class="ph"><span class="st">In development</span><span class="ico">Store</span></div>
+      <h3>Luxury Ladies’ Suits Store</h3>
+      <p>An e-commerce website for ladies’ suits with a shop, filters, product pages, cart drawer and multi-step checkout with Cash on Delivery. Security comes first: Zod validation, secure headers and rate limiting.</p>
+      <div class="chips"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Zod</span></div>
+    </article>
+    <article class="card rv" style="--d:.16s">
+      <div class="ph"><span class="st">Completed</span><span class="ico">Portfolio</span></div>
+      <h3>This Portfolio Website</h3>
+      <p>My personal portfolio, built from my LinkedIn profile with AI coding tools. It has light and dark themes, a terminal demo and a built-in assistant that answers questions about me.</p>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>AI tools</span></div>
+    </article>
   </div>
   <div class="row" style="margin-top:24px"><a class="btn mag" href="https://github.com/shamirkhan12611" target="_blank" rel="noopener">See my GitHub</a></div>
 </section>
@@ -359,7 +375,7 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
   <div class="qr" id="qr"><button type="button">Skills</button><button type="button">Experience</button><button type="button">Education</button><button type="button">Certificates</button><button type="button">Contact</button></div>
   <form class="cf" id="chatForm" autocomplete="off">
     <input id="chatInput" type="text" placeholder="Ask a question…" aria-label="Your question" maxlength="200">
-    <button class="btn pri sm" type="submit">Send</button>
+    <button class="btn pri sm" type="button" id="chatSend">Send</button>
   </form>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -432,6 +448,22 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
     var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
     a.remove(); return Promise.resolve(ok);
   }
+  // Email links: a plain mailto: link does nothing on computers without a mail app set up.
+  // On phones we open the mail app. On computers we open Gmail in a new tab and also copy the address.
+  var MAIL = 'shamirkhan12611@gmail.com', SUBJECT = 'Hello Shahmir, I saw your portfolio';
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    var isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    var mailto = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(SUBJECT);
+    if (isPhone){ window.location.href = mailto; return; }
+    copyText(MAIL);
+    var w = window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(MAIL) + '&su=' + encodeURIComponent(SUBJECT), '_blank');
+    if (w) { try { w.opener = null; } catch (err) {} }
+    showToast(w ? 'Opening Gmail. Email copied: ' + MAIL : 'Email copied: ' + MAIL);
+    if (!w) window.location.href = mailto;
+  });
   $('copyBtn').addEventListener('click', function(){
     var mail = 'shamirkhan12611@gmail.com';
     copyText(mail).then(function(ok){ showToast(ok ? 'Email copied' : 'Copy failed. Email: ' + mail); });
@@ -445,32 +477,50 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
   var L_LI = { label: 'LinkedIn', href: 'https://www.linkedin.com/in/shahmir-khan-239163387' };
   var kb = [
     { k: ['hi','hello','hey','salam','salaam','assalam','aoa'], a: 'Hi! I’m a small assistant on Shahmir’s portfolio. Ask me about his skills, experience, education, certification, location or how to contact him.' },
-    { k: ['who is shahmir','who is he','about shahmir','about him','introduce','bio','kaun'], a: 'Shahmir Khan is an entry-level AI engineer from Karachi, Pakistan. He has a Computer Science background, is currently pursuing Intermediate, and works on agentic AI, AI automation and prompt engineering.' },
+    { k: ['who is shahmir','who is he','about shahmir','about him','tell me about shahmir','tell me about him','what does he do','what can he do','what he does','what do you do','introduce','bio','summary','overview','profile','kaun','kya karta'], a: 'Shahmir Khan is an entry-level AI engineer from Karachi, Pakistan. He has a Computer Science background, is currently pursuing Intermediate, and works on agentic AI, AI automation and prompt engineering.' },
     { k: ['certificate','certificates','certification','certifications','certified','ust','panaversity','piaic','presidential','course','level'], a: 'Shahmir has four certificates. From the Presidential Initiative for Artificial Intelligence & Computing (both January 30, 2026): Prompt and Context Engineering Level 1 Developer, and Agentic AI Professional Level 2 Developer. Also “OpenClaw with General Agents” from Panaversity (July 2026) and “Create Your First Python Program” from UST.', l: [{ label: 'See the certificates', href: '#certificates' }] },
-    { k: ['skill','tool','tech','stack','python','mcp','claude','gemini','openclaw','agent','llm','prompt'], a: 'Top skills: agentic AI development, knowledge engineering and artificial intelligence. He works with prompt engineering, AI agents, OpenClaw, Digital FTEs, MCP, Claude Code, Gemini CLI and LLMs. His Python is at beginner level.' },
-    { k: ['experience','job','role','engineer','company','career','working','work'], a: 'Shahmir has been an AI Engineer since September 2026, based in Karachi. His focus is artificial intelligence, agentic AI, AI automation and intelligent systems, using tools like Claude Code and Gemini CLI.' },
-    { k: ['education','study','studying','college','school','degree','intermediate','university','student','qualification'], a: 'He is studying Intermediate in Computer Science at Siraj ud Daullah Government Degree College, and has a Computer Science background from Matric.' },
+    { k: ['skill','tool','tech','stack','python','mcp','claude','gemini','openclaw','agent','llm','prompt','strength','strengths','expertise','good at','hunar'], a: 'Top skills: agentic AI development, knowledge engineering and artificial intelligence. He works with prompt engineering, AI agents, OpenClaw, Digital FTEs, MCP, Claude Code, Gemini CLI and LLMs. His Python is at beginner level.' },
+    { k: ['experience','job','role','engineer','company','career','working','work','tajurba','kaam'], a: 'Shahmir has been an AI Engineer since September 2026, based in Karachi. His focus is artificial intelligence, agentic AI, AI automation and intelligent systems, using tools like Claude Code and Gemini CLI.' },
+    { k: ['education','study','studying','college','school','degree','intermediate','university','student','qualification','taleem','parhai','padhai'], a: 'He is studying Intermediate in Computer Science at Siraj ud Daullah Government Degree College, and has a Computer Science background from Matric.' },
     { k: ['where','location','city','karachi','pakistan','based','live','sindh','kahan'], a: 'Shahmir is based in Karachi, Sindh, Pakistan.' },
     { k: ['contact','email','mail','hire','reach','linkedin','github','phone','number','message','rabta'], a: 'The easiest way to reach Shahmir is by email: shamirkhan12611@gmail.com. You can also find him on GitHub and LinkedIn. There is no phone number on this page.', l: [L_ML, L_GH, L_LI] },
-    { k: ['project','built','build','demo','sample'], a: 'His projects are not published yet. They will appear in the Projects section and on his GitHub.', l: [L_GH] },
+    { k: ['project','built','build','demo','sample'], a: 'Shahmir is working on WazAI (an AI WhatsApp agent platform) and a luxury ladies’ suits online store, and he built this portfolio website. See the Projects section for details.', l: [L_GH] },
     { k: ['internship','opportunity','opportunities','available','availability','open'], a: 'Yes. Shahmir is open to internships and learning opportunities, and likes connecting with professionals.', l: [L_ML] },
     { k: ['goal','future','aim','plan','dream'], a: 'His goal is to become a skilled AI engineer and contribute to innovative tech solutions.' },
     { k: ['learning','learn','currently'], a: 'He is currently learning LLMs, agentic systems, cloud technologies and modern automation tools, mostly through online platforms and hands-on practice.' },
     { k: ['cv','resume','résumé'], a: 'There is no résumé file on this site yet. His LinkedIn profile has the full background.', l: [L_LI] },
-    { k: ['bot','chatbot','assistant','robot','human','gpt'], a: 'I’m a simple assistant built into this page. I answer from the information on this portfolio, so I’m not a full AI model and I can’t chat about other topics.' },
+    { k: ['bot','chatbot','assistant','robot','human','gpt','who are you','are you ai','yourself','your name'], a: 'I’m a simple assistant built into this page. I answer from the information on this portfolio, so I’m not a full AI model and I can’t chat about other topics.' },
+    { k: ['name','full name','called','naam'], a: 'His name is Shahmir Khan.' },
+    { k: ['age','old','born','birthday','date of birth','umar'], a: 'His age and date of birth are not listed on this portfolio. You can see his background in the About, Experience and Education sections.', l: [L_LI] },
+    { k: ['language','languages','speak','urdu','english','bolta'], a: 'Spoken languages are not listed on this page. For programming, Shahmir is learning Python (beginner level) and works with AI tools like Claude Code and Gemini CLI.' },
+    { k: ['react','javascript','html','css','nextjs','web','website','frontend','backend','java','sql'], a: 'This page lists Python (beginner), Claude Code, Gemini CLI, MCP, OpenClaw, Digital FTEs, AI agents and LLMs. Other technologies are not listed, so please email him to ask.', l: [L_ML] },
+    { k: ['salary','price','rate','fee','cost','charge','paid'], a: 'Pay or rates are not listed here. Please email Shahmir to discuss internships or projects.', l: [L_ML] },
     { k: ['thanks','thank','thx','shukriya','shukria'], a: 'You’re welcome! Anything else you’d like to know?' }
   ];
-  var fallback = { a: 'I can only answer from what’s on this page, and I don’t have that. Try asking about skills, experience, education, certification or contact, or email Shahmir directly.', l: [L_ML] };
+  var fallback = { a: 'Sorry, I don’t have that on this page. Try asking: “What are his skills?”, “Where does he study?”, “What certificates does he have?” or “How can I contact him?”, or email Shahmir directly.', l: [L_ML] };
 
+  // Matches one word against a key. Allows a one-letter typo on longer words.
+  function near(a, b){
+    if (a === b) return true;
+    if (a.length < 5 || b.length < 5 || Math.abs(a.length - b.length) > 1) return false;
+    var i = 0, j = 0, d = 0;
+    while (i < a.length && j < b.length){
+      if (a[i] === b[j]){ i++; j++; continue; }
+      if (++d > 1) return false;
+      if (a.length > b.length) i++; else if (a.length < b.length) j++; else { i++; j++; }
+    }
+    return d + (a.length - i) + (b.length - j) <= 1;
+  }
   function reply(q){
-    var text = q.toLowerCase().replace(/[^a-z0-9\u00e9\s]/g, ' ');
-    var tokens = text.split(/\s+/).filter(Boolean);
+    var text = ' ' + q.toLowerCase().replace(/[^a-z0-9\u00e9\s]/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+    var tokens = text.trim().split(' ').filter(Boolean);
     var best = null, top = 0;
     kb.forEach(function(e){
       var s = 0;
       e.k.forEach(function(key){
-        var hit = key.indexOf(' ') > -1 ? text.indexOf(key) > -1 : tokens.some(function(t){ return t === key || (key.length > 3 && t.indexOf(key) === 0); });
-        if (hit) s++;
+        if (key.indexOf(' ') > -1){ if (text.indexOf(' ' + key + ' ') > -1) s += 2; }
+        else if (tokens.some(function(t){ return t === key || (key.length > 3 && t.indexOf(key) === 0); })) s++;
+        else if (tokens.some(function(t){ return near(t, key); })) s += 0.5;
       });
       if (s > top){ top = s; best = e; }
     });
@@ -514,7 +564,21 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
   $('chatClose').addEventListener('click', function(){ setOpen(false); });
   box.addEventListener('keydown', function(e){ if (e.key === 'Escape') setOpen(false); });
   $('qr').addEventListener('click', function(e){ if (e.target.tagName === 'BUTTON') send(e.target.textContent); });
-  $('chatForm').addEventListener('submit', function(e){ e.preventDefault(); send(inp.value); inp.value = ''; });
+  function submitChat(){ var v = inp.value; if (!v.trim()) return; send(v); inp.value = ''; inp.focus(); }
+  $('chatForm').addEventListener('submit', function(e){ e.preventDefault(); submitChat(); });
+  var sendBtn = $('chatSend');
+  // Keep the keyboard open when Send is tapped, so the layout does not jump and the tap is not lost
+  sendBtn.addEventListener('mousedown', function(e){ e.preventDefault(); });
+  sendBtn.addEventListener('click', submitChat);
+
+  // On phones, lift the chat above the on-screen keyboard so the Send button stays visible
+  function fitChat(){
+    var vv = window.visualViewport; if (!vv) return;
+    var kb = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    if (kb > 80){ box.style.bottom = (kb + 12) + 'px'; box.style.height = Math.min(540, vv.height - 24) + 'px'; }
+    else { box.style.bottom = ''; box.style.height = ''; }
+  }
+  if (window.visualViewport){ visualViewport.addEventListener('resize', fitChat); visualViewport.addEventListener('scroll', fitChat); }
 
   // Light / dark theme toggle (the choice is remembered in this browser)
   var docEl = document.documentElement, themeBtn = $('themeBtn'), themeMeta = document.querySelector('meta[name="theme-color"]');
@@ -531,7 +595,7 @@ footer{text-align:center;padding:30px 20px 44px;color:var(--muted);font-size:.88
   });
 
   // Simulated terminal typing loop (decoration only, runs no real command)
-  var lines = [['$ ', 'gemini "plan my next AI project"'], ['✓ ', 'connecting MCP server... done'], ['✓ ', 'agent: ready to automate workflows']];
+  var lines = [['$ ', 'claude "build an agent that automates my daily workflow"'], ['✓ ', 'connecting MCP server... done'], ['✓ ', 'loading tools: files, web, code, calendar'], ['✓ ', 'agent: planning tasks and executing step by step'], ['✓ ', 'digital FTE: online and ready to ship']];
   var term = $('term');
   function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
   async function demo(){
